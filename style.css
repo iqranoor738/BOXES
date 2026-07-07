@@ -1,0 +1,69 @@
+
+/* General body styles for a base appearance */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+}
+
+/* a) Apply a background color to the header to create a visual separation. */
+/* j) Set a minimum height for the header to ensure it maintains a certain height. */
+header {
+    background-color:gainsboro; /* Dark background for visual separation */
+    color: white;
+    min-height: 120px; /* Ensures a minimum height for the header */
+    padding-top: 10px; /* Add some top padding so content isn't flush with the top */
+}
+
+/* b) Set a fixed width for the header and center align it on the page. */
+/* This can be achieved by setting a fixed width and using auto margins */
+header {
+    width: 80%; /* Fixed width for the header */
+    margin-left: auto;
+    margin-right: auto;
+    text-align: left; /* Center aligns the text content inside the header */
+}
+
+/* c) Create a navigation bar by styling the <nav> element with a background color, padding, and a bottom border. */
+/* d) Apply a box shadow to the navigation bar for depth. */
+/* e) Set a specific height for the navigation bar and vertically align its contents. */
+nav {
+    background-color: rgb(73, 68, 68);
+    padding: 10px 0; /* Add padding top and bottom */
+    border-bottom: 3px solid whitesmoke; /* Bottom border for style */
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); /* Box shadow for depth */
+    height: 30px; /* Specific height for the nav bar */
+    line-height: 30px; /* Vertically aligns the inline text content */
+    text-align: left; /* Centers the navigation links within the nav bar */
+}
+
+/* f) Increase the font size of the navigation links. */
+/* g) Add some margin to the navigation links for spacing. */
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 1.1em; /* Increase font size */
+    margin: 0 15px; /* Add horizontal margin for spacing */
+}
+
+/* h) Style the main title by increasing its font size and applying bold text. */
+/* k) Apply a top and bottom margin to the main title. */
+h1 {
+    color: black;
+    font-size: 1.5em; /* Increase font size */
+    font-weight: bold; /* Ensure bold text */
+    margin-top: 20px; /* Top margin */
+    margin-bottom: 10px; /* Bottom margin */
+}
+
+/* i) Use a sub-title class to give the sub-title paragraph a different font size and color. */
+/* l) Apply a right and left padding to the sub-title. */
+.sub-title {
+    text-align: left;
+    font-size: 1.1em; /* Different font size */
+    color:gray; /* Different color */
+    padding-left: 20px; /* Left padding */
+    padding-right: 20px; /* Right padding */
+    margin: 0; /* Remove default paragraph margins for better control */
+}
